@@ -1,0 +1,10 @@
+{
+  "name": "notebooklm",
+  "version": "0.1.0",
+  "description": "Programmatic access to Google NotebookLM via notebooklm-py — create notebooks, add sources, chat, generate podcasts / videos / quizzes / flashcards / infographics / slide decks, and download artifacts. Wraps the community-authored notebooklm-py skill.",
+  "author": {
+    "name": "Mike Simmons",
+    "url": "https://github.com/layerone-mjs"
+  },
+  "keywords": ["notebooklm", "research", "podcast", "ai", "memory", "knowledge-base"]
+}
